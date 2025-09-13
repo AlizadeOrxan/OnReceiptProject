@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="FrameworkDetectionExcludesConfiguration">
+    <file type="web" url="file://$PROJECT_DIR$/APIGateWay" />
+    <file type="web" url="file://$PROJECT_DIR$/citizen-service-01" />
+    <file type="web" url="file://$PROJECT_DIR$/ms-doctor" />
+    <file type="web" url="file://$PROJECT_DIR$/PharmacyService" />
+    <file type="web" url="file://$PROJECT_DIR$/Receipt-Service" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="17 (3)" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
